@@ -1,0 +1,69 @@
+# Dataset folders - don't commit large image datasets
+merged_datasets/*/images/
+merged_datasets/fundus/images/
+merged_datasets/oct/images/
+*.jpg
+*.jpeg
+*.png
+*.tiff
+*.bmp
+
+# API Keys and sensitive files - IMPORTANT FOR SECURITY
+api_keys.py
+.env
+*.key
+
+# You might want to include the CSV files for structure reference
+# but exclude them if they contain sensitive information
+# merged_datasets/*/labels.csv
+
+# Model checkpoints - usually too large for git
+checkpoints/
+*.h5
+*.weights.h5
+*.pkl
+*.pb
+saved_model/
+*.keras
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# WandB experiment tracking
+wandb/
+.wandb/
+
+# Temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
